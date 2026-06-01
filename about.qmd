@@ -1,0 +1,9 @@
+---
+title: "About"
+---
+
+## About Me
+
+My name is **Harshil Kurapati**, and I am a student in *college*.
+
+[Kane's Free Data Science Bootcamp](https://bootcamp.davidkane.info)
